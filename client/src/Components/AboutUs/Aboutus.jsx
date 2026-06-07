@@ -59,9 +59,9 @@ function AboutUs() {
       image: "https://avatars.githubusercontent.com/u/108082819?v=4",
     },
     {
-      name: "Mitu",
+      name: "Rumi",
       role: "CFO & Strategy",
-      image: "https://wallpapers.com/images/hd/muslim-girl-hijab-cartoon-driv1bhmbawo0lac.jpg",
+      image: "https://res.cloudinary.com/dkkf9gp2k/image/upload/v1780852436/photo_2026-06-05_22-58-23_hc7jxu.jpg",
     },
   ]
 
